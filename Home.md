@@ -1,0 +1,3 @@
+Welcome to the hello-Books wiki!
+
+This project adheres to the [Airbnb style guide](https://github.com/airbnb/javascript). All codes must be written in ES6 and must adhere to this guideline.
