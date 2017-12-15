@@ -2,7 +2,7 @@
 
 The main repository will always hold two evergreen branches:
 - master
-- development
+- develop
 
 The different types of supporting branches we may use are:
 - Chore branches
